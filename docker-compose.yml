@@ -1,0 +1,6 @@
+services:
+  sga-ubs-frontend:
+    build: .
+    container_name: sga-ubs-frontend
+    ports:
+      - "3000:80"
